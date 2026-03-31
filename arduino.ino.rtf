@@ -1,0 +1,34 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 //Pin for GSR Sensor (foil electrodes)\
+int gsrPin = A0; // GSR sensor connected to analog pin Al\
+// Pin for Piezo Sensor 1 (A1)\
+int piezolPin = Al; // Piezo sensor 1 connected to Al\
+// Pin for Oximeter Sensor (A3)\
+int oximeterPin = A3; // Oximeter sensor connected to A3\
+void setup () \{\
+Serial.begin (9600); // Initialize serial communication at 9600 bps\
+void 10op() \{\
+// Read sensor values\
+int gsiValue = analogRead (gsrPin) ;\
+// Read GSR sensor value\
+int piezolValue = analogRead (piezolPin); // Read Piezo sensor 1 value\
+int oximeterValue = analogRead (oximeterPin); // Read Oximeter sensor\
+value\
+// Print sensor values in a format suitable for Serial Plotter\
+Serial.print (gsrValue);\
+// GSR sensor value (A0)\
+Serial.print \uc0\u65288 "\\t"\u65289 \u65307 \
+// Tab character to separate values\
+Serial-print (piezolValue);\
+// Piezo sensor 1 value (A1)\
+Serial.print ("\\t");\
+// Tab character to separate values\
+Serial.println (oximeterValue); // Oximeter sensor value (A3) followed by\
+a newline\
+delay (100); // Delay for stability (100ms = 10 samples per second) \}\}}
